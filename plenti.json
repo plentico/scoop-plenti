@@ -1,12 +1,12 @@
 {
-    "version": "0.8.24",
+    "version": "0.8.25",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/plentico/plenti/releases/download/v0.8.24/plenti_0.8.24_windows_64-bit.zip",
+            "url": "https://github.com/plentico/plenti/releases/download/v0.8.25/plenti_0.8.25_windows_64-bit.zip",
             "bin": [
                 "plenti.exe"
             ],
-            "hash": "68c574d4b1d240fc2e16df14cccef9a5abc349a7ab4f06ad92f891f9f4967bf6"
+            "hash": "7b6fb67d36debb7c17149cf43630102f77d22587703034dd1118c766d2c7d499"
         }
     },
     "homepage": "https://plenti.co/",
